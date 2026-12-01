@@ -54,3 +54,4 @@ docs/context/team-and-data.md
 *.parquet
 data/
 
+.vercel
