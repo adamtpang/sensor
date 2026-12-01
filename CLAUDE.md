@@ -1,0 +1,21 @@
+@AGENTS.md
+
+# CLAUDE.md - sensor
+
+Adam's project for the SHP x Sensor Bio Wearable Data Hackathon (Friday, December 4, 6 PM CT to Sunday,
+December 6, 2026, 6 PM CT, Summit House, Austin). Event context: `docs/context/event.md`. Team, prizes, data access
+and the build plan: `docs/context/team-and-data.md`, which is git-ignored on purpose because it names teammates and
+the repo is public. Keep it local.
+
+- Live landing page: https://sensor.vercel.app (Vercel project `sensor`).
+- GitHub: https://github.com/adamtpang/sensor (public, so judges can read it).
+- Template: official `create-next-app` (Next.js 16, App Router, TypeScript, Tailwind v4, ESLint, src dir),
+  https://github.com/vercel/next.js/tree/canary/packages/create-next-app
+- Analytics: shared fleet PostHog project, added by `Aether/tools/analytics/posthog-rollout.mjs`.
+- Lead idea (not final, Adam waits for the judging rubric promised near Dec 4): a live ease-vs-strain view from raw
+  PPG. Fallback: a raw-PPG waveform workbench.
+- Hard rules: wellness only, no diagnostic claims. Never commit real biometric exports or anyone's data; keep raw
+  data files out of git.
+- Deploys: git pushes do not build (vercel.app-only rule, $20/month budget). Deploy by hand with
+  `vercel deploy --prod --scope adamtpangs-projects` from a clean, pushed commit, with Adam's go.
+- No em dashes. Not affiliated with Sensor Bio or Silicon Hills Project.
