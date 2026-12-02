@@ -19,3 +19,5 @@ the repo is public. Keep it local.
 - Deploys: git pushes do not build (vercel.app-only rule, $20/month budget). Deploy by hand with
   `vercel deploy --prod --scope adamtpangs-projects` from a clean, pushed commit, with Adam's go.
 - No em dashes. Not affiliated with Sensor Bio or Silicon Hills Project.
+
+The Sensor Bio read client and export loader are in `sensorbio/`. API and SDK notes: `docs/context/api-sdk.md`. Ranked ideas: `docs/context/ideas.md`. Tests: `python -m pytest tests/unit/test_sensorbio.py` (after `pip install -e ".[dev]"` in a local venv). The `sensorbio/fixtures/` zip is synthetic, not a recording. `.env.example` lists `SENSORBIO_API_KEY=` with no value; never commit `.env` or a real key.

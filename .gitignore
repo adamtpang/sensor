@@ -32,6 +32,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
 
 # vercel
 .vercel
@@ -46,7 +47,6 @@ docs/context/team-and-data.md
 
 .claude/
 .vercel
-.env*
 
 
 # Raw wearable exports never go in git
@@ -55,3 +55,13 @@ docs/context/team-and-data.md
 data/
 
 .vercel
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Synthetic fixtures used by tests (not recordings from a person or a band)
+!sensorbio/fixtures/**/*.csv
