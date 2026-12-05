@@ -21,3 +21,5 @@ the repo is public. Keep it local.
 - No em dashes. Not affiliated with Sensor Bio or Silicon Hills Project.
 
 The Sensor Bio read client and export loader are in `sensorbio/`. API and SDK notes: `docs/context/api-sdk.md`. Ranked ideas: `docs/context/ideas.md`. Tests: `python -m pytest tests/unit/test_sensorbio.py` (after `pip install -e ".[dev]"` in a local venv). The `sensorbio/fixtures/` zip is synthetic, not a recording. `.env.example` lists `SENSORBIO_API_KEY=` with no value; never commit `.env` or a real key.
+
+Kickoff context (Dec 4): judging and rules in `docs/context/judging-and-rules.md`, deck text in `docs/context/kickoff-deck.md`, data access and keys in `docs/context/data-access.md`, the platform overview transcript in `docs/context/kickoff-transcript.md`, and strategy in `docs/context/strategy.md`. Read judging-and-rules.md before choosing what to build.
