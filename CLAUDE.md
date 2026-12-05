@@ -7,7 +7,7 @@ December 6, 2026, 6 PM CT, Summit House, Austin). Event context: `docs/context/e
 and the build plan: `docs/context/team-and-data.md`, which is git-ignored on purpose because it names teammates and
 the repo is public. Keep it local.
 
-- Live landing page: https://sensor.vercel.app (Vercel project `sensor`).
+- Live landing page: https://sensorbio.vercel.app (Vercel project `sensor`; also https://sensor-azure.vercel.app. The name sensor.vercel.app belongs to another account).
 - GitHub: https://github.com/adamtpang/sensor (public, so judges can read it).
 - Template: official `create-next-app` (Next.js 16, App Router, TypeScript, Tailwind v4, ESLint, src dir),
   https://github.com/vercel/next.js/tree/canary/packages/create-next-app
